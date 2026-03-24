@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* AgriPrice AI Design Tokens */
+    /* Page bg #EFF2EC => oklch(0.95 0.012 140) */
+    --background: 0.95 0.012 140;
+    /* #111111 */
+    --foreground: 0.15 0 0;
+    /* Card white #FFFFFF */
+    --card: 1 0 0;
+    --card-foreground: 0.15 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0 0;
+    /* Primary green #2F5D2E */
+    --primary: 0.38 0.1 140;
+    --primary-foreground: 1 0 0;
+    /* Sage #CFE3C6 */
+    --secondary: 0.88 0.06 140;
+    --secondary-foreground: 0.3 0.08 140;
+    /* Muted */
+    --muted: 0.94 0.02 140;
+    --muted-foreground: 0.52 0 0;
+    /* Accent pale green #E4F0DD */
+    --accent: 0.94 0.04 140;
+    --accent-foreground: 0.38 0.1 140;
+    /* Destructive #C0392B */
+    --destructive: 0.5 0.18 25;
+    --destructive-foreground: 1 0 0;
+    /* Border #E6E6E6 */
+    --border: 0.91 0 0;
+    --input: 0.91 0 0;
+    --ring: 0.38 0.1 140;
+    /* Chart colors */
+    --chart-1: 0.48 0.13 145;
+    --chart-2: 0.5 0.18 25;
+    --chart-3: 0.7 0.15 85;
+    --chart-4: 0.6 0.12 200;
+    --chart-5: 0.55 0.1 60;
+    /* Sidebar */
+    --sidebar: 0.97 0.008 140;
+    --sidebar-foreground: 0.15 0 0;
+    --sidebar-primary: 0.38 0.1 140;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.04 140;
+    --sidebar-accent-foreground: 0.38 0.1 140;
+    --sidebar-border: 0.91 0 0;
+    --sidebar-ring: 0.38 0.1 140;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-brand {
+    color: oklch(0.38 0.1 140);
+  }
+  .bg-brand {
+    background-color: oklch(0.38 0.1 140);
+  }
+  .bg-brand-light {
+    background-color: oklch(0.94 0.04 140);
+  }
+  .bg-page {
+    background-color: oklch(0.95 0.012 140);
+  }
+  .border-brand {
+    border-color: oklch(0.38 0.1 140);
+  }
+  .text-body {
+    color: oklch(0.32 0 0);
+  }
+  .text-muted-body {
+    color: oklch(0.52 0 0);
+  }
+  .text-heading {
+    color: oklch(0.15 0 0);
+  }
+  .bg-footer {
+    background-color: oklch(0.22 0 0);
+  }
+  .text-footer {
+    color: oklch(0.94 0 0);
+  }
+}
